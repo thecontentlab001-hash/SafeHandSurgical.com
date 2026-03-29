@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patient Feedback | Dr. Alok Agarwal</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .feedback-hero {
+      background: linear-gradient(to right, var(--primary-dark), var(--primary));
+      padding: 10rem 0 4rem;
+      color: var(--white);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-brand">Elite<span>Surgical</span></a>
+      <div class="nav-links" style="align-items: center;">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+        <a href="feedback.html" class="active">Feedback</a>
+        <div style="width: 1px; height: 20px; background: var(--border); margin: 0 0.5rem;"></div>
+        <span style="font-size: 0.85rem; font-weight: 600; color: var(--text-muted);">ENG / हिंदी</span>
+        <a href="appointment.html" class="btn btn-primary" style="padding: 0.5rem 1rem; margin-left: 0.5rem;">Book Consult</a>
+      </div>
+      <button class="mobile-menu-btn">☰</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="feedback-hero">
+    <div class="container">
+      <h1 style="color: var(--white);">Patient Feedback</h1>
+      <p style="color: rgba(255,255,255,0.8); max-width: 600px; margin: 0 auto;">Your experience matters to us. Please share your thoughts on your treatment with Dr. Alok Agarwal so we can continue to improve our standard of care.</p>
+    </div>
+  </section>
+
+  <!-- Feedback Form -->
+  <section class="section" style="background-color: var(--background);">
+    <div class="container" style="max-width: 800px;">
+      <div class="form-container" style="margin-top: -8rem; position: relative; z-index: 10;">
+        <form id="feedbackForm">
+          <h3 style="margin-bottom: 2rem;">Rate Your Experience</h3>
+          
+          <div class="form-group" style="text-align: center; margin-bottom: 2rem;">
+            <label style="font-weight: 600; margin-bottom: 1rem; font-size: 1.1rem;">Overall Rating</label>
+            <div class="rating-group">
+              <input type="radio" id="star5" name="rating" value="5" required>
+              <label for="star5" title="5 stars">★</label>
+              <input type="radio" id="star4" name="rating" value="4">
+              <label for="star4" title="4 stars">★</label>
+              <input type="radio" id="star3" name="rating" value="3">
+              <label for="star3" title="3 stars">★</label>
+              <input type="radio" id="star2" name="rating" value="2">
+              <label for="star2" title="2 stars">★</label>
+              <input type="radio" id="star1" name="rating" value="1">
+              <label for="star1" title="1 star">★</label>
+            </div>
+          </div>
+          
+          <div class="form-group" style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+            <div>
+              <label for="ptName">Patient Name</label>
+              <input type="text" id="ptName" name="ptName" class="form-control" required placeholder="E.g. Rajesh Kumar">
+            </div>
+            <div>
+              <label for="treatment">Treatment Received</label>
+              <select id="treatment" name="treatment" class="form-control" required>
+                <option value="">Select Treatment</option>
+                <option value="General Surgery">General Surgery</option>
+                <option value="Laparoscopic Surgery">Laparoscopic Procedure</option>
+                <option value="Laser Surgery">Laser Treatment</option>
+                <option value="Consultation">General Consultation</option>
+              </select>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="review">Your Review / Comments</label>
+            <textarea id="review" name="review" class="form-control" rows="5" required placeholder="Tell us about the care you received, the staff behavior, and your recovery..."></textarea>
+          </div>
+          
+          <button type="submit" id="submitFeedbackBtn" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">Submit Feedback securely</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">Dr. Alok Agarwal</div>
+        <p style="margin-top: 1rem;">Setting the standard in modern, compassionate surgical care utilizing breakthrough technologies.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="about.html">About Surgeon</a></li>
+          <li><a href="services.html">Our Services</a></li>
+          <li><a href="feedback.html">Leave Feedback</a></li>
+          <li><a href="appointment.html">Book Appointment</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#general">General Surgery</a></li>
+          <li><a href="services.html#laparoscopic">Laparoscopic Protocol</a></li>
+          <li><a href="services.html#laser">Laser Precision</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>📞 +91 8130577541</li>
+          <li>✉️ bbkdr.alokagrawal@gmail.com</li>
+          <li>📍 L-1 Navin Shahdara,<br>New Delhi, 110032</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 EliteSurgical Practice. All Rights Reserved.</p>
+      <p style="margin-top: 0.5rem; font-size: 0.8rem; color: rgba(255,255,255,0.5);">Website Designed &amp; Developed by <strong>Nikunj Bhardwaj</strong> | <a href="mailto:nikunjbhardwaj987@gmail.com" style="color: var(--accent); text-decoration: underline;">nikunjbhardwaj987@gmail.com</a></p>
+    </div>
+  </footer>
+
+  <!-- Floating Action Buttons -->
+  <div class="fab-container">
+    <button class="fab fab-chat-toggle" id="openChatBtn" title="Ask Virtual Assistant">🤖</button>
+    <a href="https://wa.me/918130577541" class="fab fab-whatsapp" target="_blank" title="Chat on WhatsApp">💬</a>
+    <a href="tel:+918130577541" class="fab fab-call" title="Call for Emergency">📞</a>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
